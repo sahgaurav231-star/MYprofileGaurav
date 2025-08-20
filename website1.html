@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My 1st Website</title>
+  <style>
+    body {
+      background-color: rgb(240, 246, 208);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    header { text-align: left; margin-bottom: 20px; }
+    header h1 { font-style: italic; }
+    header h2 { margin-top: 10px; }
+
+    .container { display: flex; align-items: flex-start; gap: 30px; }
+    .text { color: black; }
+    img { width: 400px; height: 500px; border-radius: 7px; }
+
+    .b, .a {
+      cursor: pointer;
+      padding: 8px 14px;
+      background-color: rgb(199, 212, 124);
+      border: none;
+      border-radius: 7px;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    .b:hover, .a:hover { background-color: rgb(80, 94, 48); }
+
+    footer { margin-top: 30px; text-align: center; font-size: 14px; color: #555; }
+
+    #details, #details1 {
+      display: none;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>HI,</h1>
+  <h2>I AM AWESOME</h2>
+</header>
+
+<div class="container">
+  <div class="text">
+    <p style="text-align: justify;">
+It's me Gaurav,I am a cheerful and positive person, always curious and eager to learn new things. I enjoy making friends 
+and connecting with people, sharing ideas, and having fun together. I have a strong passion for computers, coding, and technology, and I love spending my 
+free time playing video games or exploring new places and adventure
+s. I take my studies seriously and strive to improve myself every day, aiming to achieve my goals and make a meaningful impact in the future
+    </p>
+
+    <p>
+      For more details about me:
+      <button class="b" onclick="toggleDetails('details')">Click Here</button>
+    </p>
+
+    <div id="details">
+      <h3>Basic Info</h3>
+      <p>Name: Gaurav Sah<br>Age: 18<br>Gender: Male<br>Height: 5'11"<br>Build: Slim<br>Skin tone: Wheatish<br>Hair: Black, short<br>Eyes: Dark brown, expressive</p>
+
+      <h3>Personality</h3>
+      <p>Cheerful and positive in nature.<br>Curious and eager to learn new things.<br>Friendly and easily makes new friends.</p>
+
+      <h3>Hobbies & Interests</h3>
+      <p>Passionate about computers, coding, and technology 💻<br>Plays video games during free time 🎮<br>Likes to explore new places and adventures 🌍</p>
+
+      <h3>Education & Goals</h3>
+      <p>Studies in class 12 (Physical)<br>Performs well in science and computer subjects</p>
+    </div>
+
+    <p>
+      To contact me:
+      <button class="a" onclick="toggleDetails('details1')">Click Here</button>
+    </p>
+
+    <div id="details1">
+      <a href="https://www.instagram.com/sahmanish782/" target="_blank">Instagram</a><br>
+      <a href="https://www.facebook.com/gaurav.sah.259229" target="_blank">Facebook</a><br>
+      <a href="https://www.tiktok.com/@gauravsah759" target="_blank">Tiktok</a>
+    </div>
+
+  </div>
+
+  <div class="image">
+    <img src="use.png" alt="My profile picture">
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2025 My Portfolio Website</p>
+</footer>
+
+<script>
+function toggleDetails(id) {
+  var d = document.getElementById(id);
+  d.style.display = (d.style.display === "none") ? "block" : "none";
+}
+</script>
+
+</body>
+</html>
+
